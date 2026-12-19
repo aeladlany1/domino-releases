@@ -6,7 +6,7 @@
     "ar": "أول نسخة",
     "en": "First release"
   },
-  "isMandatory": true,
+  "isMandatory": false,
   "sha256": "d4e7407183040a75178172d9cf3da5c2fdc14b87b6ea302494201ff20fef4938",
   "sizeBytes": 14129189
 }
