@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "1.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/aeladlany1/domino-releases/main/App-Version/app-debug.apk",
+  "releaseNotes": {
+    "ar": "أول نسخة",
+    "en": "First release"
+  },
+  "isMandatory": false,
+  "sha256": "e124dc4511d210bebac9192ebadadd95fea1f977e4ab3e03c70393481f77627b",
+  "sizeBytes": 14119281
+}
